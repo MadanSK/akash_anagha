@@ -55,11 +55,13 @@
   .postcard-front img {
     width: 80%;
     height: 65%;
-    object-fit: contain;
+    object-fit: cover;
+    object-position: 55% 20%;
+    transform: scale(1.3);
     display: block;
     margin: 4% auto 0;
-    mask-image: radial-gradient(ellipse at 50% 50%, black 55%, transparent 75%);
-    -webkit-mask-image: radial-gradient(ellipse at 50% 50%, black 55%, transparent 75%);
+    mask-image: radial-gradient(ellipse at 50% 50%, black 50%, transparent 75%);
+    -webkit-mask-image: radial-gradient(ellipse at 50% 50%, black 50%, transparent 75%);
   }
   /* Overlay hint */
   .postcard-hint {
@@ -181,8 +183,7 @@
 <div class="postcard-wrap">
   <div class="postcard" id="postcard" onclick="openInvite()">
     <div class="postcard-front">
-      <!-- Ensure you save an image named lakshmi-venkateshwara.jpg in this folder -->
-      <img src="lakshmi-venkateshwara.jpg" alt="Sri Lakshmi Venkateshwara"
+      <img src="couple-illustration.png" alt="Akash & Anagha"
            onerror="this.style.display='none'; this.parentNode.style.background='linear-gradient(135deg,#fbf8ee,#f3e5ab)'"/>
       <div class="postcard-names">Akash & Anagha</div>
       <div class="postcard-hint">✦ Tap to open your invitation ✦</div>
